@@ -1,0 +1,20 @@
+{
+  "name": "mf2py",
+  "package": "mf2py",
+  "version": "1.0.0",
+  "title": "مكتبة mf2py — مكتبة mf2py للغة APL للغة APL",
+  "description": "مكتبة mf2py للغة APL. كلمات عربية للغة APL تلف حزمة mf2py.",
+  "entry": "mf2py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mf2py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mf2py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mf2py"
+}
